@@ -1,0 +1,36 @@
+<view class="container">
+  <view class="logo">
+    <text>🛍️ 购物商城</text>
+  </view>
+
+  <view class="login-form">
+    <view class="form-group">
+      <text>手机号</text>
+      <input 
+        type="text" 
+        placeholder="请输入手机号" 
+        value="{{phone}}"
+        bindinput="handlePhoneInput"
+      />
+    </view>
+
+    <view class="form-group">
+      <text>密码</text>
+      <input 
+        type="password" 
+        placeholder="请输入密码" 
+        value="{{password}}"
+        bindinput="handlePasswordInput"
+      />
+    </view>
+
+    <button class="login-button" bindtap="login" loading="{{loading}}">
+      登录
+    </button>
+  </view>
+
+  <view class="register-link">
+    <text>没有账号?</text>
+    <navigator url="/pages/login/register/register" class="link">立即注册</navigator>
+  </view>
+</view>

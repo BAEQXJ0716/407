@@ -1,0 +1,62 @@
+.container {
+  padding: 40rpx 20rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.logo {
+  margin: 60rpx 0 80rpx;
+  text-align: center;
+}
+
+.logo text {
+  font-size: 48rpx;
+  color: #e4393c;
+}
+
+.login-form {
+  width: 100%;
+  margin-bottom: 40rpx;
+}
+
+.form-group {
+  margin-bottom: 30rpx;
+}
+
+.form-group text {
+  display: block;
+  font-size: 26rpx;
+  color: #333;
+  margin-bottom: 12rpx;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 20rpx;
+  border: 1px solid #ddd;
+  border-radius: 8rpx;
+  font-size: 28rpx;
+  box-sizing: border-box;
+}
+
+.login-button {
+  width: 100%;
+  background-color: #e4393c;
+  color: #fff;
+  padding: 20rpx 0;
+  font-size: 32rpx;
+  border-radius: 8rpx;
+  margin-top: 30rpx;
+}
+
+.register-link {
+  text-align: center;
+  font-size: 24rpx;
+  color: #999;
+}
+
+.register-link .link {
+  color: #e4393c;
+  margin-left: 10rpx;
+}
